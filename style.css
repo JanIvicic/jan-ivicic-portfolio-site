@@ -1,0 +1,130 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    color: white;
+    overflow-x: hidden;
+    transition: background 0.8s ease;
+}
+
+.layout {
+    display: grid;
+    grid-template-columns: 22vw 1fr;
+    min-height: 100vh;
+}
+
+.sidebar {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+
+    padding: 4vh 2vw;
+
+    border-right: 0.1vh solid rgba(255,255,255,0.08);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    background: rgba(0,0,0,0.2);
+    backdrop-filter: blur(10px);
+}
+
+.avatar {
+    width: 20vh;
+    height: 20vh;
+    border-radius: 50%;
+    background-size: cover;
+    background-position: center;
+
+    margin-bottom: 2vh;
+
+    border: 0.2vh solid rgba(255,255,255,0.2);
+}
+
+.name {
+    font-size: 3.5vh;
+    margin-bottom: 4vh;
+    opacity: 0.9;
+}
+
+.nav {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5vh;
+    padding-top: 6vh;
+    font-size: 2.5vh;
+}
+
+.item {
+    padding: 1.5vh 1.2vw;
+    border-radius: 1vh;
+    cursor: pointer;
+    opacity: 0.5;
+    transition: 0.25s;
+}
+
+.item:hover {
+    opacity: 1;
+    background: rgba(255,255,255,0.05);
+}
+
+.item.active {
+    opacity: 1;
+    background: rgba(124,92,255,0.25);
+    border-left: 0.3vh solid #7c5cff;
+}
+
+.content {
+    padding: 0;
+}
+
+.section {
+    min-height: 100vh;
+
+    padding: 10vh 5vw;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.tag {
+    font-size: 1.5vh;
+    opacity: 0.5;
+    margin-bottom: 1vh;
+}
+
+h1 {
+    font-size: 6vh;
+    margin-bottom: 2vh;
+}
+
+p {
+    font-size: 2.2vh;
+    opacity: 0.85;
+    max-width: 55vw;
+    line-height: 1.6;
+}
+
+@media (max-width: 900px) {
+    .layout {
+        grid-template-columns: 1fr;
+    }
+
+    .sidebar {
+        position: relative;
+        height: auto;
+        border-right: none;
+        border-bottom: 0.1vh solid rgba(255,255,255,0.08);
+    }
+
+    .section {
+        padding: 8vh 6vw;
+    }
+}
