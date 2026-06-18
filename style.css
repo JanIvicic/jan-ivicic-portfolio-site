@@ -1,130 +1,186 @@
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: Arial, sans-serif;
+:root{
+  --bg:#07080c;
+  --fg:#f5f7fa;
+  --muted:rgba(245,247,250,0.6);
+  --accent:#7c5cff;
 }
 
-body {
-    color: white;
-    overflow-x: hidden;
-    transition: background 0.8s ease;
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:system-ui, sans-serif;
 }
 
-.layout {
-    display: grid;
-    grid-template-columns: 22vw 1fr;
-    min-height: 100vh;
+html{
+  scroll-snap-type:y proximity;
+  scroll-behavior:smooth;
 }
 
-.sidebar {
-    position: sticky;
-    top: 0;
-    height: 100vh;
-
-    padding: 4vh 2vw;
-
-    border-right: 0.1vh solid rgba(255,255,255,0.08);
-
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-
-    background: rgba(0,0,0,0.2);
-    backdrop-filter: blur(10px);
+body{
+  background:var(--bg);
+  color:var(--fg);
+  overflow-x:hidden;
 }
 
-.avatar {
-    width: 20vh;
-    height: 20vh;
-    border-radius: 50%;
-    background-size: cover;
-    background-position: center;
-
-    margin-bottom: 2vh;
-
-    border: 0.2vh solid rgba(255,255,255,0.2);
+/* NAV */
+nav{
+  position:fixed;
+  top:2vh;
+  right:2vw;
+  z-index:50;
+  display:flex;
+  gap:1.5vw;
 }
 
-.name {
-    font-size: 3.5vh;
-    margin-bottom: 4vh;
-    opacity: 0.9;
+.lang{
+  padding:1vh 1.5vw;
+  border:0.1vw solid rgba(255,255,255,0.15);
+  border-radius:1vh;
+  cursor:pointer;
+  transition:0.3s;
+  font-size:1vw;
 }
 
-.nav {
-    width: 100%;
-    display: flex;
-    flex-direction: column;
-    gap: 1.5vh;
-    padding-top: 6vh;
-    font-size: 2.5vh;
+.lang:hover{
+  border-color:var(--accent);
 }
 
-.item {
-    padding: 1.5vh 1.2vw;
-    border-radius: 1vh;
-    cursor: pointer;
-    opacity: 0.5;
-    transition: 0.25s;
+/* SECTIONS */
+section{
+  height:100vh;
+  width:100vw;
+  scroll-snap-align:start;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  padding:10vh 10vw;
+  opacity:0;
+  transform:translateY(6vh);
+  transition:1s ease;
 }
 
-.item:hover {
-    opacity: 1;
-    background: rgba(255,255,255,0.05);
+section.active{
+  opacity:1;
+  transform:translateY(0);
 }
 
-.item.active {
-    opacity: 1;
-    background: rgba(124,92,255,0.25);
-    border-left: 0.3vh solid #7c5cff;
+/* HERO VIDEO */
+.hero{
+  position:relative;
+  overflow:hidden;
 }
 
-.content {
-    padding: 0;
+.hero video{
+  position:absolute;
+  top:0;
+  left:0;
+  width:100vw;
+  height:100vh;
+  object-fit:cover;
+  opacity:0.35;
 }
 
-.section {
-    min-height: 100vh;
-
-    padding: 10vh 5vw;
-
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
+.hero-content{
+  position:relative;
+  z-index:2;
 }
 
-.tag {
-    font-size: 1.5vh;
-    opacity: 0.5;
-    margin-bottom: 1vh;
+h1{
+  font-size:6vw;
 }
 
-h1 {
-    font-size: 6vh;
-    margin-bottom: 2vh;
+h2{
+  font-size:3vw;
+  margin-bottom:2vh;
 }
 
-p {
-    font-size: 2.2vh;
-    opacity: 0.85;
-    max-width: 55vw;
-    line-height: 1.6;
+p{
+  font-size:1.4vw;
+  color:var(--muted);
+  max-width:60vw;
 }
 
-@media (max-width: 900px) {
-    .layout {
-        grid-template-columns: 1fr;
-    }
+.hero-photo{
+  width:18vw;
+  height:18vw;
+  border-radius:50%;
+  object-fit:cover;
+  display:block;
+  margin-bottom:4vh;
+  border:0.15vw solid rgba(255,255,255,0.2);
+  box-shadow:0 0 5vw rgba(124,92,255,0.25);
+}
 
-    .sidebar {
-        position: relative;
-        height: auto;
-        border-right: none;
-        border-bottom: 0.1vh solid rgba(255,255,255,0.08);
-    }
+/* CARDS */
+.grid{
+  display:flex;
+  gap:2vw;
+  margin-top:3vh;
+}
 
-    .section {
-        padding: 8vh 6vw;
-    }
+.card{
+  flex:1;
+  padding:3vh;
+  border:0.1vw solid rgba(255,255,255,0.1);
+  border-radius:2vh;
+  cursor:pointer;
+  transition:0.4s;
+}
+
+.card:hover{
+  transform:scale(1.03);
+  border-color:var(--accent);
+}
+
+/* METRICS */
+.metrics{
+  display:flex;
+  gap:5vw;
+  margin-top:3vh;
+}
+
+.metric h3{
+  font-size:3vw;
+  color:var(--accent);
+}
+
+.metric p{
+  font-size:1.2vw;
+}
+
+/* MODAL */
+.modal{
+  position:fixed;
+  top:0;
+  left:0;
+  width:100vw;
+  height:100vh;
+  background:rgba(0,0,0,0.8);
+  display:none;
+  align-items:center;
+  justify-content:center;
+  z-index:100;
+}
+
+.modal-content{
+  width:70vw;
+  height:70vh;
+  background:#0f1118;
+  border-radius:2vh;
+  padding:5vh;
+  overflow:auto;
+}
+
+.close{
+  position:absolute;
+  top:3vh;
+  right:3vw;
+  cursor:pointer;
+  font-size:2vw;
+}
+
+/* PARALLAX */
+.parallax{
+  transform:translateY(var(--y));
 }

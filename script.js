@@ -1,89 +1,48 @@
-const items = document.querySelectorAll(".item");
-const sections = document.querySelectorAll(".section");
+/* LANGUAGE */
+const data = {
+ sk:{
+  title:"Ján Ivicic",
+  subtitle:"Student · Leader · Creator · Event Manager · Developer · Animator"
+ },
+ en:{
+  title:"Jan Ivicic",
+  subtitle:"Student · Leader · Creator · Event Manager · Developer · Animator"
+ },
+ de:{
+  title:"Jan Ivicic",
+  subtitle:"Student · Leiter · Kreator · Event Manager · Entwickler · Animator"
+ }
+};
 
-let activeId = null;
-let isSnapping = false;
-
-function setActive(id) {
-    if (activeId === id) return;
-    activeId = id;
-
-    items.forEach(i => i.classList.remove("active"));
-    const item = document.querySelector(`[data-target="${id}"]`);
-    if (item) item.classList.add("active");
-
-    const sec = document.getElementById(id);
-    if (sec) {
-        document.body.style.background = sec.dataset.color;
-    }
+function setLang(l){
+ document.getElementById("title").innerText=data[l].title;
+ document.getElementById("subtitle").innerText=data[l].subtitle;
 }
+setLang("sk");
 
-function getClosestSection() {
-    const center = window.innerHeight / 2;
+/* SCROLL ANIMATION */
+const sections=document.querySelectorAll("section");
 
-    let closest = null;
-    let minDist = Infinity;
+const obs=new IntersectionObserver(e=>{
+ e.forEach(x=>{
+  if(x.isIntersecting) x.target.classList.add("active");
+ });
+},{threshold:0.25});
 
-    sections.forEach(sec => {
-        const rect = sec.getBoundingClientRect();
-        const secCenter = rect.top + rect.height / 2;
-        const dist = Math.abs(center - secCenter);
+sections.forEach(s=>obs.observe(s));
 
-        if (dist < minDist) {
-            minDist = dist;
-            closest = sec;
-        }
-    });
-
-    return closest;
-}
-
-function snapTo(section) {
-    if (!section || isSnapping) return;
-
-    isSnapping = true;
-
-    section.scrollIntoView({
-        behavior: "smooth",
-        block: "center"
-    });
-
-    setTimeout(() => {
-        isSnapping = false;
-    }, 500);
-}
-
-let ticking = false;
-
-window.addEventListener("scroll", () => {
-    if (ticking) return;
-
-    ticking = true;
-
-    requestAnimationFrame(() => {
-        const closest = getClosestSection();
-
-        if (closest && closest.id !== activeId) {
-            setActive(closest.id);
-            snapTo(closest);
-        }
-
-        ticking = false;
-    });
+/* PARALLAX */
+window.addEventListener("scroll",()=>{
+ let y=window.scrollY*0.08;
+ document.querySelector(".parallax").style.setProperty("--y",y+"vh");
 });
 
-items.forEach(item => {
-    item.addEventListener("click", () => {
-        const sec = document.getElementById(item.dataset.target);
-
-        setActive(sec.id);
-        snapTo(sec);
-    });
-});
-
-window.addEventListener("load", () => {
-    const intro = document.getElementById("intro");
-    setActive("intro");
-
-    document.body.style.background = intro.dataset.color;
-});
+/* MODAL */
+function openModal(title){
+ document.getElementById("modal").style.display="flex";
+ document.getElementById("modalTitle").innerText=title;
+ document.getElementById("modalContent").innerHTML= document.getElementById(title).innerHTML;
+}
+function closeModal(){
+ document.getElementById("modal").style.display="none";
+}
