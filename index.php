@@ -4,24 +4,37 @@
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <title>Jan Ivicic</title>
-<link rel="stylesheet" href="style.css"/>
+<link rel="stylesheet" href="assets/style.css"/>
 </head>
 
 <body>
 
 <nav>
-  <div class="lang" onclick="setLang('sk')">SK</div>
-  <div class="lang" onclick="setLang('en')">EN</div>
-  <div class="lang" onclick="setLang('de')">DE</div>
+  <div class="lang-wrapper" id="langWrapper">
+    <div class="lang-current" onclick="toggleLang()">
+      <img id="currentFlag" src="assets/flags/sk.svg" alt="SK">
+    </div>
+    <div class="lang-dropdown" id="langDropdown">
+      <div class="lang-option" onclick="setLangCustom('sk', 'assets/flags/sk.svg')">
+        <img src="assets/flags/sk.svg" alt="SK">
+      </div>
+      <div class="lang-option" onclick="setLangCustom('en', 'assets/flags/en.svg')">
+        <img src="assets/flags/en.svg" alt="EN">
+      </div>
+      <div class="lang-option" onclick="setLangCustom('de', 'assets/flags/de.svg')">
+        <img src="assets/flags/de.svg" alt="DE">
+      </div>
+    </div>
+  </div>
 </nav>
 
 <!-- HERO -->
 <section class="hero active">
-  <img class="hero-photo" src="avatar.jpg" alt="profile photo">
+  <img class="hero-photo" src="assets/avatar.jpg" alt="profile photo">
 
   <div class="hero-content parallax">
-    <h1 id="title"></h1>
-    <p id="subtitle"></p>
+    <h1 id="title">Ján Ivičič</h1>
+    <p id="subtitle">🎓 Študent. 🚀 Líder. 🎨 Tvorca. 🎤 Event manažér. 🧑‍💻 Programátor. 🔥 Animátor.</p>
   </div>
 </section>
 
@@ -139,7 +152,7 @@
     <div id="System">Content for System</div>
 </div>;
 
-<script src="script.js"></script>
+<script src="assets/script.js"></script>
 
 </body>
 </html>
