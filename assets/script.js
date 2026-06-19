@@ -2,7 +2,7 @@
 const data = {
  sk:{
   title:"Ján Ivicic",
-  subtitle:"Student · Leader · Creator · Event Manager · Developer · Animator"
+  subtitle:"🎓 Študent. 🚀 Líder. 🎨 Tvorca. 🎤 Event manažér. 🧑‍💻 Programátor. 🔥 Animátor."
  },
  en:{
   title:"Jan Ivicic",
@@ -70,4 +70,12 @@ window.addEventListener("click", (e)=>{
   if(!wrapper.contains(e.target)){
     wrapper.classList.remove("open");
   }
+});
+
+/* SCROLL INDICATOR */
+const indicator = document.querySelector(".scroll-indicator");
+
+window.addEventListener("scroll", () => {
+    const opacity = Math.max(0, 1 - window.scrollY / 200);
+    indicator.style.opacity = opacity;
 });

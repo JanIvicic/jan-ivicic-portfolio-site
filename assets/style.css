@@ -235,3 +235,42 @@ p{
   height:100%;
   object-fit:cover;
 }
+
+/* SCROLL INDICATOR */
+.scroll-indicator{
+    position:absolute;
+    bottom:-15vh;
+    left:50%;
+    transform:translateX(-50%);
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:0.8vh;
+    color:rgba(255,255,255,0.7);
+    font-size: 1.9vh;
+    letter-spacing:0.15vh;
+    text-transform:uppercase;
+    user-select:none;
+    animation:fadeUpDown 2s ease-in-out infinite;
+    transition: opacity 0.15s linear;
+    pointer-events: none;
+}
+
+.scroll-arrow{
+    width:12px;
+    height:12px;
+    border-right:2px solid rgba(255,255,255,0.7);
+    border-bottom:2px solid rgba(255,255,255,0.7);
+    transform:rotate(45deg);
+}
+
+@keyframes fadeUpDown{
+    0%,100%{
+        transform:translate(-50%,0);
+        opacity:0.5;
+    }
+    50%{
+        transform:translate(-50%,8px);
+        opacity:1;
+    }
+}
