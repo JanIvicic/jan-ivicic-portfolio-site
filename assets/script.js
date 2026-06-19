@@ -1,4 +1,4 @@
-/* LANGUAGE
+/* LANGUAGE */
 const data = {
  sk:{
   title:"Ján Ivicic",
@@ -14,11 +14,14 @@ const data = {
  }
 };
 
+let curr_lang
+
 function setLang(l){
  document.getElementById("title").innerText=data[l].title;
  document.getElementById("subtitle").innerText=data[l].subtitle;
+ curr_lang = l;
 }
-setLang("sk");*/
+setLang("sk");
 
 /* SCROLL ANIMATION */
 const sections=document.querySelectorAll("section");
@@ -49,10 +52,12 @@ function closeModal(){
 
 /* LANG SELECT */
 function toggleLang(){
+  document.getElementById(curr_lang).style.display = "none";
   document.getElementById("langWrapper").classList.toggle("open");
 }
 
 function setLangCustom(lang, flag){
+  document.getElementById(curr_lang).style.display = "flex";
   setLang(lang);
 
   document.getElementById("currentFlag").src = flag;
