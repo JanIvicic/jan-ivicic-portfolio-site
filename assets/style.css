@@ -25,7 +25,7 @@ body{
 
 /* NAV */
 nav{
-  position:fixed;
+  position:absolute;
   top:2vh;
   right:2vw;
   z-index:50;
@@ -177,7 +177,7 @@ p{
 
 /* LANG SELECT */
 .lang-wrapper{
-  position:fixed;
+  position: absolute;
   top:2vh;
   right:2vw;
   z-index:100;
@@ -186,9 +186,9 @@ p{
 .lang-current{
   width:4vw;
   height:4vw;
-  border-radius:1vh;
+  border-radius:50%;
   overflow:hidden;
-  border:0.1vw solid rgba(255,255,255,0.15);
+  border:0.3vw solid rgba(255,255,255,0.15);
   cursor:pointer;
   transition:0.3s;
 }
@@ -217,9 +217,9 @@ p{
 .lang-option{
   width:4vw;
   height:4vw;
-  border-radius:1vh;
+  border-radius:50%;
   overflow:hidden;
-  border:0.1vw solid rgba(255,255,255,0.1);
+  border:0.3vw solid rgba(255,255,255,0.1);
   cursor:pointer;
   transition:0.3s;
   display:flex;
