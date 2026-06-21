@@ -1,18 +1,35 @@
+/* Created by Jan Ivicic © 2026 */
+
 /* LANGUAGE */
 const data = {
   sk: {
-    name: "Ján Ivičič",
-    shortdesc: "🎓 Študent. 🚀 Líder. 🎨 Tvorca. 🎤 Event manažér. 🧑‍💻 Programátor. 🔥 Animátor."
+    hero_name: "Ján Ivičič",
+    hero_desc: "🎓 Študent. 🚀 Líder. 🎨 Tvorca. 🎤 Event manažér. 🧑‍💻 Programátor. 🔥 Animátor.",
+    hero_scroll: "Nižšie nájdete viac",
+
+    contact_header: "Kontakt",
+    contact_desc: "Neváhajte ma kontaktovať, ak chcete spolupracovať, prediskutovať nápady alebo sa len jednoducho pozdraviť! Poďme spolu vytvoriť niečo zmysluplné. 🚀",
+    contact_credits: "Vytvoril Ján Ivičič. Všetky práva vyhradené. © 2026"
   },
 
   en: {
-    name: "Ján Ivičič",
-    shortdesc: "🎓 Student. 🚀 Leader. 🎨 Creator. 🎤 Event manager. 🧑‍💻 Programmer. 🔥 Youth Animator."
+    hero_name: "Ján Ivičič",
+    hero_desc: "🎓 Student. 🚀 Leader. 🎨 Creator. 🎤 Event manager. 🧑‍💻 Programmer. 🔥 Youth Animator.",
+    hero_scroll: "Scroll to find more",
+
+    contact_header: "Contact",
+    contact_desc: "Feel free to reach out if you'd like to collaborate, discuss ideas, or simply say hi! Let's create something meaningful. 🚀",
+    contact_credits: "Created by Ján Ivičič. All rights reserved. © 2026"
   },
 
   de: {
-    name: "Ján Ivičič",
-    shortdesc: "🎓 Student. 🚀 Leader. 🎨 Schöpfer. 🎤 Event manager. 🧑‍💻 Entwickler. 🔥 Animator."
+    hero_name: "Ján Ivičič",
+    hero_desc: "🎓 Student. 🚀 Leader. 🎨 Schöpfer. 🎤 Event manager. 🧑‍💻 Entwickler. 🔥 Animator.",
+    hero_scroll: "Scrollen Sie, um mehr zu finden",
+
+    contact_header: "Kontakt",
+    contact_desc: "Melde dich gerne, wenn du mit mir zusammenarbeiten, Ideen besprechen oder einfach nur Hallo sagen möchtest! Lasst uns gemeinsam etwas Sinnvolles erschaffen. 🚀",
+    contact_credits: "Erstellt von Ján Ivičič. Alle Rechte vorbehalten. © 2026"
   }
 };
 

@@ -1,3 +1,5 @@
+/* Created by Jan Ivicic © 2026 */
+
 :root{
   --bg:#07080c;
   --fg:#f5f7fa;
@@ -44,6 +46,106 @@ nav{
 
 .lang:hover{
   border-color:var(--accent);
+}
+
+/* LANG SELECT */
+.lang-wrapper{
+  position: absolute;
+  top:2vh;
+  right:2vw;
+  z-index:100;
+}
+
+.lang-current{
+  width:4vw;
+  height:4vw;
+  border-radius:50%;
+  overflow:hidden;
+  border:0.3vw solid rgba(255,255,255,0.15);
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.lang-current:hover{
+  border-color:var(--accent);
+}
+
+.lang-current img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+
+.lang-dropdown{
+  margin-top:1vh;
+  display:none;
+  flex-direction:column;
+  gap:1vh;
+}
+
+.lang-wrapper.open .lang-dropdown{
+  display:flex;
+}
+
+.lang-option{
+  width:4vw;
+  height:4vw;
+  border-radius:50%;
+  overflow:hidden;
+  border:0.3vw solid rgba(255,255,255,0.1);
+  cursor:pointer;
+  transition:0.3s;
+  display:flex;
+}
+
+.lang-option:hover{
+  transform:scale(1.05);
+  border-color:var(--accent);
+}
+
+.lang-option img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+
+/* SCROLL INDICATOR */
+.scroll-indicator{
+    position:absolute;
+    bottom:-15vh;
+    left:50%;
+    transform:translateX(-50%);
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:0.8vh;
+    color:rgba(255,255,255,0.7);
+    font-size: 1.9vh;
+    letter-spacing:0.15vh;
+    text-transform:uppercase;
+    user-select:none;
+    animation:fadeUpDown 2s ease-in-out infinite;
+    transition: opacity 0.15s linear;
+    pointer-events: none;
+}
+
+.scroll-arrow{
+    width:12px;
+    height:12px;
+    border-right:2px solid rgba(255,255,255,0.7);
+    border-bottom:2px solid rgba(255,255,255,0.7);
+    transform:rotate(45deg);
+}
+
+@keyframes fadeUpDown{
+    0%,100%{
+        transform:translate(-50%,0);
+        opacity:0.5;
+    }
+    50%{
+        transform:translate(-50%,8px);
+        opacity:1;
+    }
 }
 
 /* SECTIONS */
@@ -175,102 +277,15 @@ p{
   transform:translateY(var(--y));
 }
 
-/* LANG SELECT */
-.lang-wrapper{
-  position: absolute;
-  top:2vh;
-  right:2vw;
-  z-index:100;
-}
-
-.lang-current{
-  width:4vw;
-  height:4vw;
-  border-radius:50%;
-  overflow:hidden;
-  border:0.3vw solid rgba(255,255,255,0.15);
-  cursor:pointer;
-  transition:0.3s;
-}
-
-.lang-current:hover{
-  border-color:var(--accent);
-}
-
-.lang-current img{
-  width:100%;
-  height:100%;
-  object-fit:cover;
-}
-
-.lang-dropdown{
-  margin-top:1vh;
-  display:none;
+/* CREDITS */
+#credits{
+  font-size:1vw;
+  color:var(--muted);
+  position:absolute;
+  bottom:-4vh;
+  left:50%;
+  transform:translateX(-50%);
+  display:flex;
   flex-direction:column;
-  gap:1vh;
-}
-
-.lang-wrapper.open .lang-dropdown{
-  display:flex;
-}
-
-.lang-option{
-  width:4vw;
-  height:4vw;
-  border-radius:50%;
-  overflow:hidden;
-  border:0.3vw solid rgba(255,255,255,0.1);
-  cursor:pointer;
-  transition:0.3s;
-  display:flex;
-}
-
-.lang-option:hover{
-  transform:scale(1.05);
-  border-color:var(--accent);
-}
-
-.lang-option img{
-  width:100%;
-  height:100%;
-  object-fit:cover;
-}
-
-/* SCROLL INDICATOR */
-.scroll-indicator{
-    position:absolute;
-    bottom:-15vh;
-    left:50%;
-    transform:translateX(-50%);
-    display:flex;
-    flex-direction:column;
-    align-items:center;
-    gap:0.8vh;
-    color:rgba(255,255,255,0.7);
-    font-size: 1.9vh;
-    letter-spacing:0.15vh;
-    text-transform:uppercase;
-    user-select:none;
-    animation:fadeUpDown 2s ease-in-out infinite;
-    transition: opacity 0.15s linear;
-    pointer-events: none;
-}
-
-.scroll-arrow{
-    width:12px;
-    height:12px;
-    border-right:2px solid rgba(255,255,255,0.7);
-    border-bottom:2px solid rgba(255,255,255,0.7);
-    transform:rotate(45deg);
-}
-
-@keyframes fadeUpDown{
-    0%,100%{
-        transform:translate(-50%,0);
-        opacity:0.5;
-    }
-    50%{
-        transform:translate(-50%,8px);
-        opacity:1;
-    }
+  align-items:center;
 }

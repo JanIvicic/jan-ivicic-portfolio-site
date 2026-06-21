@@ -1,3 +1,4 @@
+<!-- Created by Jan Ivicic © 2026 -->
 <!DOCTYPE html>
 <html lang="sk">
 <head>
@@ -34,11 +35,11 @@
   <img class="hero-photo" src="assets/avatar.jpg" alt="profile photo">
 
   <div class="hero-content parallax">
-    <h1 id="title" data-lang="name">Ján Ivičič</h1>
-    <p id="subtitle" data-lang="shortdesc">🎓 Študent. 🚀 Líder. 🎨 Tvorca. 🎤 Event manažér. 🧑‍💻 Programátor. 🔥 Animátor.</p>
+    <h1 id="title" data-lang="hero_name"></h1>
+    <p id="subtitle" data-lang="hero_desc"></p>
 
     <div class="scroll-indicator">
-      <span>Scroll to find more</span>
+      <span data-lang="hero_scroll"></span>
       <div class="scroll-arrow"></div>
     </div>
   </div>
@@ -130,14 +131,15 @@
 
 <!-- CONTACT -->
 <section>
-  <h2>Contact</h2>
-  <p>Let’s build something meaningful.</p>
+  <h2 data-lang="contact_header"></h2>
+  <p data-lang="contact_desc"></p>
 
   <div class="grid">
-    <div class="card">email@example.com</div>
-    <div class="card">Instagram</div>
-    <div class="card">LinkedIn</div>
+    <a href="mailto:ivicic.dev@gmail.com" target="_blank" class="card" style="text-decoration: none; color: #f5f7fa">ivicic.dev@gmail.com</a>
+    <a href="https://github.com/JonySVK" target="_blank" class="card" style="text-decoration: none; color: #f5f7fa">GitHub</a>
   </div>
+
+  <p id="credits" data-lang="contact_credits"></p>
 </section>
 
 <!-- MODAL -->
