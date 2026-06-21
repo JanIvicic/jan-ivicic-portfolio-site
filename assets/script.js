@@ -1,27 +1,44 @@
 /* LANGUAGE */
 const data = {
- sk:{
-  title:"Ján Ivicic",
-  subtitle:"🎓 Študent. 🚀 Líder. 🎨 Tvorca. 🎤 Event manažér. 🧑‍💻 Programátor. 🔥 Animátor."
- },
- en:{
-  title:"Jan Ivicic",
-  subtitle:"Student · Leader · Creator · Event Manager · Developer · Animator"
- },
- de:{
-  title:"Jan Ivicic",
-  subtitle:"Student · Leiter · Kreator · Event Manager · Entwickler · Animator"
- }
+  sk: {
+    name: "Ján Ivičič",
+    shortdesc: "🎓 Študent. 🚀 Líder. 🎨 Tvorca. 🎤 Event manažér. 🧑‍💻 Programátor. 🔥 Animátor."
+  },
+
+  en: {
+    name: "Ján Ivičič",
+    shortdesc: "🎓 Student. 🚀 Leader. 🎨 Creator. 🎤 Event manager. 🧑‍💻 Programmer. 🔥 Youth Animator."
+  },
+
+  de: {
+    name: "Ján Ivičič",
+    shortdesc: "🎓 Student. 🚀 Leader. 🎨 Schöpfer. 🎤 Event manager. 🧑‍💻 Entwickler. 🔥 Animator."
+  }
 };
 
-let curr_lang
+let curr_lang;
 
-function setLang(l){
- document.getElementById("title").innerText=data[l].title;
- document.getElementById("subtitle").innerText=data[l].subtitle;
- curr_lang = l;
+function setLang(l) {
+  curr_lang = l;
+
+  document.querySelectorAll("[data-lang]").forEach(el => {
+    const key = el.dataset.lang;
+
+    if (data[l] && data[l][key]) {
+      el.textContent = data[l][key];
+    }
+  });
 }
-setLang("sk");
+if (navigator.language.slice(0, 2) === "sk") {
+  setLang("sk");
+  setLangCustom("sk", "assets/flags/sk.svg");
+} else if (navigator.language.slice(0, 2) === "de") {
+  setLang("de");
+  setLangCustom("de", "assets/flags/de.svg");
+} else {
+  setLang("en");
+  setLangCustom("en", "assets/flags/en.svg");
+}
 
 /* SCROLL ANIMATION */
 const sections=document.querySelectorAll("section");
