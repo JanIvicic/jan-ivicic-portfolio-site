@@ -1,4 +1,4 @@
-/* Created by Jan Ivicic © 2026 */
+/* Created by Ján Ivičič © 2026 */
 
 /* LANGUAGE */
 const data = {
@@ -7,6 +7,12 @@ const data = {
     hero_desc: "🎓 Študent. 🚀 Líder. 🎨 Tvorca. 🎤 Event manažér. 🧑‍💻 Programátor. 🔥 Animátor.",
     hero_scroll: "Nižšie nájdete viac",
 
+    student_header: "🎓 Študent",
+    student_desc: "Som študent osemročného gymnázia na Spojenej škole Svätej Rodinyv Bratislave, no škola je pre mňa len jedna časť toho, čomu sa venujem.",
+
+    leader_header: "🚀 Líder",
+    leader_desc: "Vediem tímy a sústredím sa na realné projekty.",
+
     contact_header: "Kontakt",
     contact_desc: "Neváhajte ma kontaktovať, ak chcete spolupracovať, prediskutovať nápady alebo sa len jednoducho pozdraviť! Poďme spolu vytvoriť niečo zmysluplné. 🚀",
     contact_credits: "Vytvoril Ján Ivičič. Všetky práva vyhradené. © 2026"
@@ -14,7 +20,7 @@ const data = {
 
   en: {
     hero_name: "Ján Ivičič",
-    hero_desc: "🎓 Student. 🚀 Leader. 🎨 Creator. 🎤 Event manager. 🧑‍💻 Programmer. 🔥 Youth Animator.",
+    hero_desc: "🎓 Student. 🚀 Leader. 🎨 Creator. 🎤 Event manager. 🧑‍💻 Programmer. 🔥 Youth Leader.",
     hero_scroll: "Scroll to find more",
 
     contact_header: "Contact",

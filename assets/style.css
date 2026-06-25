@@ -1,4 +1,4 @@
-/* Created by Jan Ivicic © 2026 */
+/* Created by Ján Ivičič © 2026 */
 
 :root{
   --bg:#07080c;
@@ -288,4 +288,70 @@ p{
   display:flex;
   flex-direction:column;
   align-items:center;
+}
+
+/* EDUCATION */
+.education{
+    width:70vw;
+    margin:auto;
+
+    display:flex;
+    flex-direction:column;
+    gap:2vh;
+}
+
+.edu-card{
+    width:100%;
+    min-height:12vh;
+
+    display:flex;
+    align-items:center;
+    gap:2vw;
+
+    padding:2vh 2vw;
+
+    background:rgba(255,255,255,.03);
+    border:0.1vw solid rgba(255,255,255,.08);
+    border-radius:1.5vw;
+
+    backdrop-filter:blur(1vw);
+
+    transition:0.3s;
+}
+
+.edu-card:hover{
+    transform:translateY(-0.3vh);
+    border-color:rgba(255,255,255,.15);
+}
+
+.edu-card img{
+    width:4vw;
+    height:4vw;
+    object-fit:contain;
+    opacity:.85;
+}
+
+.edu-content{
+    flex:1;
+}
+
+.edu-content h3{
+    font-size:1.4vw;
+    font-weight:700;
+    margin-bottom:0.4vh;
+}
+
+.edu-program{
+    font-size:1vw;
+    color:#bdbdbd;
+    margin-bottom:0.8vh;
+}
+
+.edu-meta{
+    display:flex;
+    gap:1.5vw;
+    flex-wrap:wrap;
+
+    color:#8f8f8f;
+    font-size:0.9vw;
 }
