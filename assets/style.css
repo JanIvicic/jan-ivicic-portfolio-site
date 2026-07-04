@@ -190,7 +190,7 @@ h2{
 p{
   font-size:1.4vw;
   color:var(--muted);
-  max-width:60vw;
+  max-width:80vw;
 }
 
 .hero-photo{
@@ -291,15 +291,6 @@ p{
 }
 
 /* EDUCATION */
-.education{
-    width:70vw;
-    margin:auto;
-
-    display:flex;
-    flex-direction:column;
-    gap:2vh;
-}
-
 .edu-card{
     width:100%;
     min-height:12vh;
@@ -307,6 +298,8 @@ p{
     display:flex;
     align-items:center;
     gap:2vw;
+
+    margin-bottom:2vh;
 
     padding:2vh 2vw;
 
