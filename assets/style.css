@@ -262,6 +262,7 @@ p{
   border-radius:2vh;
   padding:5vh;
   overflow:auto;
+  line-height:2;
 }
 
 .close{
