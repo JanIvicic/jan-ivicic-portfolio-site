@@ -9,6 +9,7 @@ const data = {
 
     student_header: "🎓 Študent",
     student_desc: "Som študentom osemročného gymnázia na Spojenej škole Svätej Rodiny v Bratislave. Vzdelávanie vnímam ako pevný základ, no zároveň sa aktívne venujem množstvu projektov a mimoškolských aktivít. Napriek tomu si dlhodobo udržiavam výborné študijné výsledky a úspešne reprezentujem školu v predmetových olympiádach a súťažiach. V školskom roku 2024/2025 som bol pedagogickým zborom ocenený titulom Študent roka.",
+    student_edu_name: "Spojená škola Svätej Rodiny",
     student_edu_program: "Osemročné gymnázium",
     student_edu_meta_1: "📅 2021 – súčasnosť",
     student_edu_meta_2: "📍 Bratislava, Slovensko",
@@ -19,6 +20,8 @@ const data = {
     student_case_study_a_content_d: "SOČ mi tak dala možnosť prepájať.výskum,.vlastné skúsenosti a praktické projekty, zároveň si.vyskúšať odbornú prezentáciu a obhájiť.výsledky svojej práce pred odbornou porotou.",
     student_case_study_a_link_a: "Práca „Ako si prišiel do školy?“",
     student_case_study_a_link_b: "Práca „Rozvoj mladých lídrov a líderiek v záujmových voľnočasových aktivitách“",
+    student_case_study_b_title: "DofE (Cena vojvodu z Edinburghu)",
+    student_case_study_c_title: "Olympiády, súťaže a iné úspechy",
 
     leader_header: "🚀 Líder",
     leader_desc_a: "Už niekoľko rokov sa venujem vedeniu tímu Kolégia Zelenej školy na mojom gymnáziu. Spoločne pracujeme na ekologizácii školy, pripravujeme a organizujeme rôzne aktivity, podujatia a kampane a snažíme sa do environmentálnych tém zapájať našu školskú komunitu.",
@@ -39,6 +42,7 @@ const data = {
 
     student_header: "🎓 Student",
     student_desc: "I am a student at the eight-year grammar school at Spojená škola Svätej Rodiny in Bratislava. Education is important to me, but I also dedicate my time to various projects and extracurricular activities. Despite this, I maintain excellent academic performance and actively participate in subject olympiads and competitions. In the 2024/2025 school year, I was honored with the title of Student of the Year by the teaching staff.",
+    student_edu_name: "Holy Family United School (Spojená škola Svätej Rodiny)",
     student_edu_program: "Eight-year grammar school",
     student_edu_meta_1: "📅 2021 – present",
     student_edu_meta_2: "📍 Bratislava, Slovakia",
@@ -49,6 +53,8 @@ const data = {
     student_case_study_a_content_d: "SOČ provided me with the opportunity to connect research, personal experiences, and practical projects, as well as to practice professional presentation and defend the results of my work before an expert jury.",
     student_case_study_a_link_a: "Work \"How did you get to school?\" (in Slovak)",
     student_case_study_a_link_b: "Work \"Development of young leaders in extracurricular activities\" (in Slovak)",
+    student_case_study_b_title: "DofE (Duke of Edinburgh's Award)",
+    student_case_study_c_title: "Olympiads, competitions, and other achievements",
 
     leader_header: "🚀 Leader",
     leader_desc_a: "For several years, I have been leading the Green School College team at my grammar school. Together, we work on making the school more environmentally friendly, prepare and organize various activities, events, and campaigns, and strive to engage our school community in environmental topics.",
@@ -69,6 +75,7 @@ const data = {
 
     student_header: "🎓 Student",
     student_desc: "Ich bin ein Schüler des achtjährigen Gymnasiums an Spojená škola Svätej Rodiny in Bratislava, aber die Schule ist nur ein Teil dessen, was ich meiner Zeit widme. Trotzdem zeichne ich mich in der Schule aus und nehme aktiv an verschiedenen Wettbewerben und Facholympiaden teil. Im Schuljahr 2024/2025 wurde ich vom Lehrkörper mit dem Titel Schüler des Jahres ausgezeichnet.",
+    student_edu_name: "Heilige Familie Vereinigte Schule (Spojená škola Svätej Rodiny)",
     student_edu_program: "Achtjähriges Gymnasium",
     student_edu_meta_1: "📅 2021 – Gegenwart",
     student_edu_meta_2: "📍 Bratislava, Slowakei",
@@ -79,6 +86,8 @@ const data = {
     student_case_study_a_content_d: "Die SOČ bot mir die Möglichkeit, Forschung, persönliche Erfahrungen und praktische Projekte zu verbinden sowie professionelle Präsentationen zu üben und die Ergebnisse meiner Arbeit vor einer Fachjury zu verteidigen.",
     student_case_study_a_link_a: "Arbeit „Wie bist du zur Schule gekommen?“ (auf Slowakisch)",
     student_case_study_a_link_b: "Arbeit „Entwicklung junger Führungskräfte in außerschulischen Aktivitäten“ (auf Slowakisch)",
+    student_case_study_b_title: "DofE (Abzeichen des Duke of Edinburgh)",
+    student_case_study_c_title: "Olympiaden, Wettbewerbe und andere Erfolge",
 
     leader_header: "🚀 Leader",
     leader_desc_a: "Seit mehreren Jahren leite ich das Team des Green School College an meinem Gymnasium. Gemeinsam arbeiten wir daran, die Schule umweltfreundlicher zu gestalten, bereiten verschiedene Aktivitäten, Veranstaltungen und Kampagnen vor und organisieren sie und bemühen uns, unsere Schulgemeinschaft in Umweltfragen einzubeziehen.",
